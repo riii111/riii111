@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="634" viewBox="0 0 640 634" role="img" aria-labelledby="title desc">
+  <title id="title">riii111 — Software Engineer &amp; Architect</title>
+  <desc id="desc">From embedded systems to distributed systems. Focus areas: Software architecture: Designing reliable and scalable backend systems. Systems from scratch: Exploring internals by building browsers and databases. Engineering productivity: Developer tooling and multi-agent workflows. Tech stack: SYSTEMS: Rust · C · C++ · MoonBit. APPLICATION: Go · Python · TypeScript · Bun · Kotlin. DATA: PostgreSQL · BigQuery. PLATFORM: Google Cloud · AWS · Terraform.</desc>
+  <rect width="640" height="634" rx="8" fill="#f4f0e9"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <rect x="28" y="30" width="8" height="8" rx="1" fill="#9f5633"/>
+    <text x="46" y="39" fill="#59635b" font-size="15">riii111</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="44" letter-spacing="-1.4" fill="#292d29">
+      <text x="28" y="100">Software Engineer</text>
+      <text x="28" y="148">&amp; Architect<tspan fill="#9f5633">.</tspan></text>
+    </g>
+    <path d="M519 43 H609 V133 H519 Z M519 88 H609 M564 43 V133 M538 69 L557 88 L538 107 M590 69 L571 88 L590 107" fill="none" stroke="#d8d4c9" stroke-width="1.5"/>
+    <text x="28" y="184" font-size="15" fill="#59635b">From embedded systems to distributed systems.</text>
+    <path d="M28 210 H612" stroke="#d8d4c9"/>
+    <text x="28" y="247" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#292d29">Focus areas</text>
+    <rect x="28" y="273" width="3" height="42" rx="1" fill="#9f5633"/>
+    <text x="43" y="289" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#292d29">Software architecture</text>
+    <text x="43" y="311" font-size="15" fill="#59635b">Designing reliable and scalable backend systems.</text>
+    <rect x="28" y="335" width="3" height="42" rx="1" fill="#9f5633"/>
+    <text x="43" y="351" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#292d29">Systems from scratch</text>
+    <text x="43" y="373" font-size="15" fill="#59635b">Exploring internals by building browsers and databases.</text>
+    <rect x="28" y="397" width="3" height="42" rx="1" fill="#9f5633"/>
+    <text x="43" y="413" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#292d29">Engineering productivity</text>
+    <text x="43" y="435" font-size="15" fill="#59635b">Developer tooling and multi-agent workflows.</text>
+    <path d="M28 466 H612" stroke="#d8d4c9"/>
+    <text x="28" y="502" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#292d29">Tech stack</text>
+    <text x="28" y="531" font-size="13" letter-spacing="0.7" fill="#9f5633">SYSTEMS</text>
+    <text x="161" y="531" font-size="15.5" fill="#292d29">Rust · C · C++ · MoonBit</text>
+    <text x="28" y="556" font-size="13" letter-spacing="0.7" fill="#9f5633">APPLICATION</text>
+    <text x="161" y="556" font-size="15.5" fill="#292d29">Go · Python · TypeScript · Bun · Kotlin</text>
+    <text x="28" y="581" font-size="13" letter-spacing="0.7" fill="#9f5633">DATA</text>
+    <text x="161" y="581" font-size="15.5" fill="#292d29">PostgreSQL · BigQuery</text>
+    <text x="28" y="606" font-size="13" letter-spacing="0.7" fill="#9f5633">PLATFORM</text>
+    <text x="161" y="606" font-size="15.5" fill="#292d29">Google Cloud · AWS · Terraform</text>
+  </g>
+</svg>
