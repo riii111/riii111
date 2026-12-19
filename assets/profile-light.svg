@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="452" viewBox="0 0 640 452" role="img" aria-labelledby="title desc">
   <title id="title">riii111 — Software Engineer &amp; Architect</title>
-  <desc id="desc">From embedded systems to distributed systems. Focus areas: Software architecture: Distributed systems, observability &amp; performance engineering. Systems from scratch: Exploring internals by building browsers and databases. Engineering productivity: Developer tooling and multi-agent workflows. Tech stack: SYSTEMS: Rust · C · C++ · MoonBit. APPLICATION: Go · Python · TypeScript · Bun · Kotlin. DATA: PostgreSQL · BigQuery. PLATFORM: Google Cloud · AWS · Terraform.</desc>
+  <desc id="desc">From embedded systems to distributed systems. Focus areas: Software architecture: Distributed systems, observability &amp; performance engineering. Systems from scratch: Projects include operating systems, databases and browsers. Engineering productivity: Developer tooling and multi-agent workflows. Tech stack: SYSTEMS: Rust · C · C++ · MoonBit. APPLICATION: Go · Python · TypeScript · Bun · Kotlin. DATA: PostgreSQL · BigQuery. PLATFORM: Google Cloud · AWS · Terraform.</desc>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="35" letter-spacing="-1.4" fill="#292d29">
       <text x="6" y="36">Software Engineer &amp; Architect<tspan fill="#9f5633">.</tspan></text>
@@ -23,7 +23,7 @@
       <text x="20" y="140" font-size="15" fill="#525c66">Distributed systems, observability &amp; performance engineering.</text>
       <rect x="6" y="170" width="3" height="37" rx="1" fill="#9f5633"/>
       <text x="20" y="184" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#292d29">Systems from scratch</text>
-      <text x="20" y="204" font-size="15" fill="#525c66">Exploring internals by building browsers and databases.</text>
+      <text x="20" y="204" font-size="15" fill="#525c66">Projects include operating systems, databases and browsers.</text>
       <rect x="6" y="234" width="3" height="37" rx="1" fill="#9f5633"/>
       <text x="20" y="248" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#292d29">Engineering productivity</text>
       <text x="20" y="268" font-size="15" fill="#525c66">Developer tooling and multi-agent workflows.</text>
@@ -46,7 +46,7 @@
       <text x="22" y="146" fill="#525c66">Distributed systems, observability &amp; performance</text>
       <rect x="6" y="161" width="4" height="48" fill="#9f5633"/>
       <text x="22" y="180" font-size="25" font-weight="600">Systems from scratch</text>
-      <text x="22" y="206" fill="#525c66">Building browsers and databases to study internals</text>
+      <text x="22" y="206" fill="#525c66">Building systems like OSes, databases and browsers</text>
       <rect x="6" y="221" width="4" height="48" fill="#9f5633"/>
       <text x="22" y="240" font-size="25" font-weight="600">Engineering productivity</text>
       <text x="22" y="266" fill="#525c66">Developer tools and multi-agent workflows</text>
