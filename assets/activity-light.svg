@@ -1,60 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="228" viewBox="0 0 640 228" font-family="Arial, sans-serif" fill="#292d29">
-<title>Public activity · Nov 19 – Dec 18 · 2026</title>
+<title>Public activity · Nov 20 – Dec 19 · 30 days</title>
 <rect x="6" y="1" width="628" height="1" rx="3" fill="#e2e6ea"/>
 <text x="6" y="31" font-size="22" fill="#292d29" text-anchor="start" font-weight="600">Recent activity</text>
-<text x="634" y="31" font-size="14" fill="#525c66" text-anchor="end" font-weight="400">Nov 19 – Dec 18 · 2026</text>
+<text x="634" y="31" font-size="14" fill="#525c66" text-anchor="end" font-weight="400">Nov 20 – Dec 19 · 30 days</text>
 <text x="6" y="67" font-size="16" fill="#292d29" text-anchor="start" font-weight="600">Project areas</text>
-<text x="307" y="67" font-size="13" fill="#525c66" text-anchor="end" font-weight="400">277 commits</text>
+<text x="307" y="67" font-size="13" fill="#525c66" text-anchor="end" font-weight="400">219 commits</text>
 <text x="6" y="96" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">AI agent tooling</text>
 <rect x="143" y="87" width="122" height="6" rx="3" fill="#e2e6ea"/>
 <rect x="143" y="87" width="122.0" height="6" rx="3" fill="#9f5633"/>
-<text x="307" y="96" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">94</text>
-<text x="6" y="125" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Dev environment</text>
+<text x="307" y="96" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">82</text>
+<text x="6" y="125" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Database tooling</text>
 <rect x="143" y="116" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="143" y="116" width="101.23" height="6" rx="3" fill="#9f5633"/>
-<text x="307" y="125" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">78</text>
-<text x="6" y="154" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Database tooling</text>
+<rect x="143" y="116" width="93.73" height="6" rx="3" fill="#9f5633"/>
+<text x="307" y="125" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">63</text>
+<text x="6" y="154" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Dev environment</text>
 <rect x="143" y="145" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="143" y="145" width="92.15" height="6" rx="3" fill="#9f5633"/>
-<text x="307" y="154" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">71</text>
+<rect x="143" y="145" width="72.9" height="6" rx="3" fill="#9f5633"/>
+<text x="307" y="154" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">49</text>
 <text x="6" y="183" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">PR automation</text>
 <rect x="143" y="174" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="143" y="174" width="40.23" height="6" rx="3" fill="#9f5633"/>
-<text x="307" y="183" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">31</text>
+<rect x="143" y="174" width="34.22" height="6" rx="3" fill="#9f5633"/>
+<text x="307" y="183" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">23</text>
 <text x="6" y="212" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Infrastructure</text>
 <rect x="143" y="203" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="143" y="203" width="3.89" height="6" rx="3" fill="#9f5633"/>
-<text x="307" y="212" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">3</text>
+<rect x="143" y="203" width="2.98" height="6" rx="3" fill="#9f5633"/>
+<text x="307" y="212" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">2</text>
 <text x="333" y="67" font-size="16" fill="#292d29" text-anchor="start" font-weight="600">Languages touched</text>
-<text x="634" y="67" font-size="13" fill="#525c66" text-anchor="end" font-weight="400">30 sampled</text>
+<text x="634" y="67" font-size="13" fill="#525c66" text-anchor="end" font-weight="400">commits</text>
 <rect x="333" y="80" width="21" height="21" rx="3" fill="#e2e6ea"/>
 <text x="343.5" y="96" font-size="12" fill="#9f5633" text-anchor="middle" font-weight="700">R</text>
 <text x="361" y="96" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Rust</text>
 <rect x="470" y="87" width="122" height="6" rx="3" fill="#e2e6ea"/>
 <rect x="470" y="87" width="122.0" height="6" rx="3" fill="#9f5633"/>
-<text x="634" y="96" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">11</text>
+<text x="634" y="96" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">68</text>
 <rect x="333" y="109" width="21" height="21" rx="3" fill="#e2e6ea"/>
 <text x="343.5" y="125" font-size="12" fill="#9f5633" text-anchor="middle" font-weight="700">TS</text>
 <text x="361" y="125" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">TypeScript</text>
 <rect x="470" y="116" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="470" y="116" width="77.64" height="6" rx="3" fill="#9f5633"/>
-<text x="634" y="125" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">7</text>
+<rect x="470" y="116" width="87.91" height="6" rx="3" fill="#9f5633"/>
+<text x="634" y="125" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">49</text>
 <rect x="333" y="138" width="21" height="21" rx="3" fill="#e2e6ea"/>
 <text x="343.5" y="154" font-size="12" fill="#9f5633" text-anchor="middle" font-weight="700">Py</text>
 <text x="361" y="154" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Python</text>
 <rect x="470" y="145" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="470" y="145" width="33.27" height="6" rx="3" fill="#9f5633"/>
-<text x="634" y="154" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">3</text>
+<rect x="470" y="145" width="66.38" height="6" rx="3" fill="#9f5633"/>
+<text x="634" y="154" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">37</text>
 <rect x="333" y="167" width="21" height="21" rx="3" fill="#e2e6ea"/>
 <text x="343.5" y="183" font-size="12" fill="#9f5633" text-anchor="middle" font-weight="700">☾</text>
 <text x="361" y="183" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">MoonBit</text>
 <rect x="470" y="174" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="470" y="174" width="22.18" height="6" rx="3" fill="#9f5633"/>
-<text x="634" y="183" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">2</text>
+<rect x="470" y="174" width="52.03" height="6" rx="3" fill="#9f5633"/>
+<text x="634" y="183" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">29</text>
 <rect x="333" y="196" width="21" height="21" rx="3" fill="#e2e6ea"/>
 <text x="343.5" y="212" font-size="12" fill="#9f5633" text-anchor="middle" font-weight="700">>_</text>
 <text x="361" y="212" font-size="15" fill="#292d29" text-anchor="start" font-weight="400">Shell</text>
 <rect x="470" y="203" width="122" height="6" rx="3" fill="#e2e6ea"/>
-<rect x="470" y="203" width="11.09" height="6" rx="3" fill="#9f5633"/>
-<text x="634" y="212" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">1</text>
+<rect x="470" y="203" width="28.71" height="6" rx="3" fill="#9f5633"/>
+<text x="634" y="212" font-size="15" fill="#292d29" text-anchor="end" font-weight="400">16</text>
 </svg>
