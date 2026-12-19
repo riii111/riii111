@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
   <title id="title">riii111 — Software Engineer &amp; Architect</title>
-  <desc id="desc">From embedded systems to distributed systems. Focus areas: Software architecture: Distributed systems, observability &amp; performance engineering. Systems from scratch: Exploring internals by building browsers and databases. Engineering productivity: Developer tooling and multi-agent workflows. Tech stack: SYSTEMS: Rust · C · C++ · MoonBit. APPLICATION: Go · Python · TypeScript · Bun · Kotlin. DATA: PostgreSQL · BigQuery. PLATFORM: Google Cloud · AWS · Terraform.</desc>
+  <desc id="desc">From embedded systems to distributed systems. Focus areas: Software architecture: Distributed systems, observability &amp; performance engineering. Systems from scratch: Projects include operating systems, databases and browsers. Engineering productivity: Developer tooling and multi-agent workflows. Tech stack: SYSTEMS: Rust · C · C++ · MoonBit. APPLICATION: Go · Python · TypeScript · Bun · Kotlin. DATA: PostgreSQL · BigQuery. PLATFORM: Google Cloud · AWS · Terraform.</desc>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="35" letter-spacing="-1.4" fill="#292d29">
       <text x="6" y="36">Software Engineer &amp; Architect<tspan fill="#9f5633">.</tspan></text>
@@ -17,7 +17,7 @@
       <text x="22" y="159" fill="#525c66">Distributed systems, observability &amp; performance</text>
       <rect x="6" y="188" width="4" height="51" fill="#9f5633"/>
       <text x="22" y="207" font-size="25" font-weight="600">Systems from scratch</text>
-      <text x="22" y="235" fill="#525c66">Building browsers and databases to study internals</text>
+      <text x="22" y="235" fill="#525c66">Building systems like OSes, databases and browsers</text>
       <rect x="6" y="264" width="4" height="51" fill="#9f5633"/>
       <text x="22" y="283" font-size="25" font-weight="600">Engineering productivity</text>
       <text x="22" y="311" fill="#525c66">Developer tools and multi-agent workflows</text>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="540" viewBox="0 0 640 540" font-family="Arial, sans-serif" fill="#eceae2">
+<title>Public activity · Nov 19 – Dec 18 · 2026</title>
+<rect x="6" y="1" width="628" height="1" rx="3" fill="#29323c"/>
+<text x="6" y="39" font-size="26" fill="#eceae2" text-anchor="start" font-weight="600">Recent activity</text>
+<text x="634" y="39" font-size="20" fill="#adb6c0" text-anchor="end" font-weight="400">Nov 19 – Dec 18 · 2026</text>
+<text x="6" y="84" font-size="23" fill="#eceae2" text-anchor="start" font-weight="600">Project areas</text>
+<text x="634" y="84" font-size="19" fill="#adb6c0" text-anchor="end" font-weight="400">277 commits</text>
+<text x="6" y="122" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">AI agent tooling</text>
+<rect x="227" y="109" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="109" width="341.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="122" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">94</text>
+<text x="6" y="160" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Dev environment</text>
+<rect x="227" y="147" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="147" width="282.96" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="160" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">78</text>
+<text x="6" y="198" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Database tooling</text>
+<rect x="227" y="185" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="185" width="257.56" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="198" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">71</text>
+<text x="6" y="236" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">PR automation</text>
+<rect x="227" y="223" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="223" width="112.46" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="236" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">31</text>
+<text x="6" y="274" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Infrastructure</text>
+<rect x="227" y="261" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="261" width="10.88" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="274" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">3</text>
+<text x="6" y="323" font-size="23" fill="#eceae2" text-anchor="start" font-weight="600">Languages touched</text>
+<text x="634" y="323" font-size="19" fill="#adb6c0" text-anchor="end" font-weight="400">30 sampled</text>
+<rect x="6" y="336" width="30" height="30" rx="3" fill="#29323c"/>
+<text x="21.0" y="358" font-size="17" fill="#e4ab85" text-anchor="middle" font-weight="700">R</text>
+<text x="47" y="361" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Rust</text>
+<rect x="227" y="348" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="348" width="341.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="361" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">11</text>
+<rect x="6" y="374" width="30" height="30" rx="3" fill="#29323c"/>
+<text x="21.0" y="396" font-size="17" fill="#e4ab85" text-anchor="middle" font-weight="700">TS</text>
+<text x="47" y="399" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">TypeScript</text>
+<rect x="227" y="386" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="386" width="217.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="399" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">7</text>
+<rect x="6" y="412" width="30" height="30" rx="3" fill="#29323c"/>
+<text x="21.0" y="434" font-size="17" fill="#e4ab85" text-anchor="middle" font-weight="700">Py</text>
+<text x="47" y="437" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Python</text>
+<rect x="227" y="424" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="424" width="93.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="437" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">3</text>
+<rect x="6" y="450" width="30" height="30" rx="3" fill="#29323c"/>
+<text x="21.0" y="472" font-size="17" fill="#e4ab85" text-anchor="middle" font-weight="700">☾</text>
+<text x="47" y="475" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">MoonBit</text>
+<rect x="227" y="462" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="462" width="62.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="475" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">2</text>
+<rect x="6" y="488" width="30" height="30" rx="3" fill="#29323c"/>
+<text x="21.0" y="510" font-size="17" fill="#e4ab85" text-anchor="middle" font-weight="700">>_</text>
+<text x="47" y="513" font-size="22" fill="#eceae2" text-anchor="start" font-weight="400">Shell</text>
+<rect x="227" y="500" width="341" height="9" rx="3" fill="#29323c"/>
+<rect x="227" y="500" width="31.0" height="9" rx="3" fill="#e4ab85"/>
+<text x="634" y="513" font-size="21" fill="#eceae2" text-anchor="end" font-weight="400">1</text>
+</svg>
