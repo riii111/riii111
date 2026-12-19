@@ -18,26 +18,25 @@
     <g class="wide">
       <text x="6" y="65" font-size="15" fill="#adb6c0">From embedded systems to distributed systems.</text>
       <path d="M6 84 H634" stroke="#30363d"/>
-      <text x="6" y="117" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#eceae2">Focus areas</text>
-      <rect x="6" y="133" width="3" height="37" rx="1" fill="#e4ab85"/>
-      <text x="20" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Software architecture</text>
-      <text x="20" y="167" font-size="15" fill="#adb6c0">Distributed systems, observability &amp; performance engineering.</text>
-      <rect x="6" y="186" width="3" height="37" rx="1" fill="#e4ab85"/>
-      <text x="20" y="200" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Systems from scratch</text>
-      <text x="20" y="220" font-size="15" fill="#adb6c0">Exploring internals by building browsers and databases.</text>
-      <rect x="6" y="239" width="3" height="37" rx="1" fill="#e4ab85"/>
-      <text x="20" y="253" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Engineering productivity</text>
-      <text x="20" y="273" font-size="15" fill="#adb6c0">Developer tooling and multi-agent workflows.</text>
-      <path d="M6 295 H634" stroke="#30363d"/>
-      <text x="6" y="329" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#eceae2">Tech stack</text>
-      <text x="6" y="357" font-size="13" letter-spacing="0.7" fill="#e4ab85">SYSTEMS</text>
-      <text x="139" y="357" font-size="15.5" fill="#eceae2">Rust · C · C++ · MoonBit</text>
-      <text x="6" y="384" font-size="13" letter-spacing="0.7" fill="#e4ab85">APPLICATION</text>
-      <text x="139" y="384" font-size="15.5" fill="#eceae2">Go · Python · TypeScript · Bun · Kotlin</text>
-      <text x="6" y="411" font-size="13" letter-spacing="0.7" fill="#e4ab85">DATA</text>
-      <text x="139" y="411" font-size="15.5" fill="#eceae2">PostgreSQL · BigQuery</text>
-      <text x="6" y="438" font-size="13" letter-spacing="0.7" fill="#e4ab85">PLATFORM</text>
-      <text x="139" y="438" font-size="15.5" fill="#eceae2">Google Cloud · AWS · Terraform</text>
+      <rect x="6" y="106" width="3" height="37" rx="1" fill="#e4ab85"/>
+      <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Software architecture</text>
+      <text x="20" y="140" font-size="15" fill="#adb6c0">Distributed systems, observability &amp; performance engineering.</text>
+      <rect x="6" y="170" width="3" height="37" rx="1" fill="#e4ab85"/>
+      <text x="20" y="184" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Systems from scratch</text>
+      <text x="20" y="204" font-size="15" fill="#adb6c0">Exploring internals by building browsers and databases.</text>
+      <rect x="6" y="234" width="3" height="37" rx="1" fill="#e4ab85"/>
+      <text x="20" y="248" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#eceae2">Engineering productivity</text>
+      <text x="20" y="268" font-size="15" fill="#adb6c0">Developer tooling and multi-agent workflows.</text>
+      <path d="M6 290 H634" stroke="#30363d"/>
+      <text x="6" y="324" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#eceae2">Tech stack</text>
+      <text x="6" y="352" font-size="13" letter-spacing="0.7" fill="#e4ab85">SYSTEMS</text>
+      <text x="139" y="352" font-size="15.5" fill="#eceae2">Rust · C · C++ · MoonBit</text>
+      <text x="6" y="379" font-size="13" letter-spacing="0.7" fill="#e4ab85">APPLICATION</text>
+      <text x="139" y="379" font-size="15.5" fill="#eceae2">Go · Python · TypeScript · Bun · Kotlin</text>
+      <text x="6" y="406" font-size="13" letter-spacing="0.7" fill="#e4ab85">DATA</text>
+      <text x="139" y="406" font-size="15.5" fill="#eceae2">PostgreSQL · BigQuery</text>
+      <text x="6" y="433" font-size="13" letter-spacing="0.7" fill="#e4ab85">PLATFORM</text>
+      <text x="139" y="433" font-size="15.5" fill="#eceae2">Google Cloud · AWS · Terraform</text>
     </g>
     <g class="narrow" display="none" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#eceae2">
       <text x="6" y="69" fill="#adb6c0">From embedded systems to distributed systems.</text>
