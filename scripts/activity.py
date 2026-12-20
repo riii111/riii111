@@ -18,7 +18,9 @@ AREAS = {
     'agents-retro': 'PR automation', 'terraleph': 'Infrastructure',
     'homebrew-tap': 'Infrastructure',
 }
-# Compact, original monograms in the profile palette.
+# 24x24 paths from https://github.com/simple-icons/simple-icons (CC0),
+# plus a custom crescent for MoonBit. Keep monograms as a fallback.
+ICONS = json.loads(Path(__file__).with_name('icons.json').read_text())
 LANGUAGES = {
     'Rust': ('R', 'rs'), 'TypeScript': ('TS', 'ts tsx mts cts'),
     'JavaScript': ('JS', 'js jsx mjs cjs'), 'Python': ('Py', 'py pyi'),
@@ -88,7 +90,7 @@ def collect(start, end):
 def render(areas, langs, period, mobile, dark, sample=False):
     fg, muted, copper, track = (('#eceae2', '#adb6c0', '#e4ab85', '#29323c') if dark
                                 else ('#292d29', '#525c66', '#9f5633', '#e2e6ea'))
-    height = 540 if mobile else 228
+    height = 561 if mobile else 228
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{height}" viewBox="0 0 640 {height}" font-family="Arial, sans-serif" fill="{fg}">',
            f'<title>Public activity · {period}</title>']
 
@@ -103,23 +105,28 @@ def render(areas, langs, period, mobile, dark, sample=False):
     label(634, 39 if mobile else 31, period, 20 if mobile else 14, muted, 'end')
     for i, counts in enumerate([areas, langs]):
         x = 6 if mobile or not i else 333
-        y = (84 + i * 239) if mobile else 67
+        y = (84 + i * 260) if mobile else 67
         width = 628 if mobile else 301
         label(x, y, ['Project areas', 'Languages touched'][i], 23 if mobile else 16, weight=600)
-        note = ('30 sampled' if sample and i else f'{sum(areas.values())} commits' if not i else 'commits')
-        label(x + width, y, note, 19 if mobile else 13, muted, 'end')
+        if not i or sample:
+            note = '30 sampled' if i else f'{sum(areas.values())} commits'
+            label(x + width, y, note, 19 if mobile else 13, muted, 'end')
         rows = sorted(counts.items(), key=lambda row: (-row[1], row[0]))[:5]
         if not rows:
             label(x, y + 30, 'No activity', 16, muted)
         for j, (name, count) in enumerate(rows):
             baseline = y + (j + 1) * (38 if mobile else 29)
-            left = x + (221 if mobile else 137)
+            left = x + (208 if mobile else 137)
             bar = width - (left - x) - (66 if mobile else 42)
             if i:
-                side = 30 if mobile else 21
-                rect(x, baseline - side + 5, side, side, track)
-                label(x + side / 2, baseline - (3 if mobile else 0), LANGUAGES[name][0],
-                      17 if mobile else 12, copper, 'middle', 700)
+                side = 27 if mobile else 18
+                center = baseline - (8 if mobile else 6)
+                if name in ICONS:
+                    transform = f'translate({x} {center - side / 2}) scale({side / 24})'
+                    svg.append(f'<path transform="{transform}" fill="{copper}" d="{ICONS[name]}"/>')
+                else:
+                    label(x + side / 2, baseline, LANGUAGES[name][0],
+                          17 if mobile else 12, copper, 'middle', 700)
             label(x + ((41 if mobile else 28) if i else 0), baseline, name, 22 if mobile else 15)
             for length, color in [(bar, track), (round(bar * count / rows[0][1], 2), copper)]:
                 rect(left, baseline - (13 if mobile else 9), length, 9 if mobile else 6, color)

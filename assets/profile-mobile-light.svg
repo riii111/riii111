@@ -23,13 +23,13 @@
       <text x="22" y="311" fill="#525c66">Developer tools and multi-agent workflows</text>
       <text x="6" y="374" font-weight="600" font-size="26">Tech stack</text>
       <text x="6" y="410" font-size="19" fill="#9f5633">SYSTEMS</text>
-      <text x="150" y="410">Rust · C · C++ · MoonBit</text>
+      <text x="214" y="410">Rust · C · C++ · MoonBit</text>
       <text x="6" y="443" font-size="19" fill="#9f5633">APPLICATION</text>
-      <text x="150" y="443">Go · Python · TypeScript · Bun · Kotlin</text>
+      <text x="214" y="443">Go · Python · TypeScript · Bun · Kotlin</text>
       <text x="6" y="476" font-size="19" fill="#9f5633">DATA</text>
-      <text x="150" y="476">PostgreSQL · BigQuery</text>
+      <text x="214" y="476">PostgreSQL · BigQuery</text>
       <text x="6" y="509" font-size="19" fill="#9f5633">PLATFORM</text>
-      <text x="150" y="509">Google Cloud · AWS · Terraform</text>
+      <text x="214" y="509">Google Cloud · AWS · Terraform</text>
     </g>
   </g>
 </svg>
