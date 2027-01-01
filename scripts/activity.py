@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 OWNER = 'riii111'
 AREAS = {
     'harnexus': 'AI agent tooling', 'harnexus-crew': 'AI agent tooling',
+    'harnexus-desk': 'AI agent tooling',
     'dotfiles': 'Dev environment', 'sabiql': 'Database tooling',
     'gh-loupe': 'PR automation', 'pr-wake': 'PR automation',
     'agents-retro': 'PR automation', 'terraleph': 'Infrastructure',
